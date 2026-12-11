@@ -1,0 +1,7 @@
+.env
+*.wav
+temp_input.wav
+__pycache__/
+*.pyc
+*.db
+*.log
